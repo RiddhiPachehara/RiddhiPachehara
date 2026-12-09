@@ -328,14 +328,3 @@ AI Engineering          █████████░░░░░░░░   55
   <img src="https://img.shields.io/badge/Portfolio-2E1065?style=for-the-badge&logo=firefoxbrowser&logoColor=C4B5FD" alt="Portfolio"/>
 </a>
 </div>
-
----
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Riddhi8077&theme=dark&hide_border=false&include_all_commits=true)
-![](https://nirzak-streak-stats.vercel.app/?user=Riddhi8077&theme=dark)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Riddhi8077&theme=dark&layout=compact)
-
----
-
-### Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Riddhi8077&limit=5&theme=dark&combine_all_yearly_contributions=true)
