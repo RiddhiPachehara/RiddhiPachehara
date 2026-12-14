@@ -308,6 +308,16 @@ AI Engineering          █████████░░░░░░░░   55
 <p align="center"><i>“I don’t want a job. I want a trajectory.”</i></p>
 
 ---
+<!-- ENGINEERING FOCUS -->
+<h2 align="center">Engineering Focus</h2>
+
+<p align="center">
+  <img
+    src="assets/engineering-focus.gif"
+    width="100%"
+    alt="Riddhi Pachehara - Animated Engineering Focus Dashboard"
+  />
+</p>
 
 ##  Connect With Me
 
